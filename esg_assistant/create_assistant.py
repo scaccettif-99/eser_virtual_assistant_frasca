@@ -165,16 +165,19 @@ in modo preciso e aggiornato.
     )
 
     # Step 2: Creazione del vector store per la knowledge base ESG
-    vector_store = client.beta.vector_stores.create(name="ESG Advisor Italia - Knowledge Base")
+    vector_store = client.vector_stores.create(name="ESG Advisor Italia - Knowledge Base")
 
-    # Caricamento dei file della knowledge base
+    # Caricamento dei file: prima su OpenAI Files, poi nel vector store
+    # (upload diretto senza polling bloccante)
     file_paths = ["./kb/esg_frameworks.txt", "./kb/esg_regulations.txt"]
-    file_streams = [open(path, "rb") for path in file_paths]
-
-    # Upload e indicizzazione dei file nel vector store
-    file_batch = client.beta.vector_stores.file_batches.upload_and_poll(
-        vector_store_id=vector_store.id, files=file_streams
-    )
+    for path in file_paths:
+        with open(path, "rb") as f:
+            uploaded = client.files.create(file=f, purpose="assistants")
+            client.vector_stores.files.create(
+                vector_store_id=vector_store.id,
+                file_id=uploaded.id,
+            )
+            print(f"File caricato: {path} → {uploaded.id}")
 
     # Step 3: Collegamento del vector store all'assistente
     assistant = client.beta.assistants.update(
