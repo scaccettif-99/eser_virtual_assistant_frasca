@@ -1,0 +1,293 @@
+ESG ADVISOR ITALIA - Knowledge Base: Normativa e Regolamentazione ESG
+
+=======================================================================
+1. QUADRO NORMATIVO EUROPEO - PANORAMICA
+=======================================================================
+
+L'Unione Europea ha sviluppato il framework normativo ESG più avanzato al mondo,
+con l'obiettivo di riorientare i flussi di capitale verso attività sostenibili
+e aumentare la trasparenza delle imprese sui temi ambientali, sociali e di governance.
+
+I PILASTRI FONDAMENTALI DELLA FINANZA SOSTENIBILE UE:
+1. CSRD (Corporate Sustainability Reporting Directive) - obbligo di rendicontazione ESG
+2. SFDR (Sustainable Finance Disclosure Regulation) - disclosure per i prodotti finanziari
+3. Tassonomia EU - classificazione delle attività economiche sostenibili
+4. CSDDD (Corporate Sustainability Due Diligence Directive) - dovuta diligenza nella supply chain
+
+=======================================================================
+2. CSRD - CORPORATE SUSTAINABILITY REPORTING DIRECTIVE
+=======================================================================
+
+RIFERIMENTO NORMATIVO: Direttiva (UE) 2022/2464, in vigore dal 5 gennaio 2023.
+Recepimento italiano: D.Lgs. di recepimento (in corso).
+
+COSA SOSTITUISCE: La precedente NFRD (Direttiva 2014/95/UE), recepita in Italia
+con D.Lgs. 254/2016, che si applicava solo alle grandi imprese di interesse pubblico
+con più di 500 dipendenti.
+
+AMPLIAMENTO DELLA PLATEA:
+La CSRD estende l'obbligo di rendicontazione sostenibilità da ~11.000 a ~50.000 aziende in UE.
+
+CALENDARIO DI APPLICAZIONE:
+
+FASE 1 - dal 1° gennaio 2024 (primo report: anno finanziario 2024, da pubblicare nel 2025):
+→ Grandi imprese di interesse pubblico già soggette alla NFRD (>500 dipendenti)
+→ Enti di interesse pubblico quotati
+
+FASE 2 - dal 1° gennaio 2025 (primo report: anno finanziario 2025, da pubblicare nel 2026):
+→ Tutte le grandi imprese UE che soddisfano almeno 2 dei 3 criteri:
+   - Più di 250 dipendenti
+   - Fatturato netto > 40 milioni di euro
+   - Totale attivo > 20 milioni di euro
+
+FASE 3 - dal 1° gennaio 2026 (primo report: anno finanziario 2026, da pubblicare nel 2027):
+→ PMI quotate su mercati regolamentati UE (con standard semplificati LSME)
+→ Piccole e non-complesse istituzioni creditizie
+→ Imprese di assicurazione captive
+
+FASE 4 - dal 1° gennaio 2028 (primo report: anno finanziario 2028):
+→ Imprese di paesi terzi con attività significativa nell'UE (>150M€ fatturato in UE)
+   e almeno una filiale grande o una controllata quotata
+
+NOTA IMPORTANTE (aggiornamento 2024-2025):
+Il "Omnibus Simplification Package" della Commissione Europea (febbraio 2025) propone
+di ritardare di 2 anni le fasi 2 e 3, e di ridurre il numero di aziende soggette.
+Le aziende in fase 2 devono seguire gli aggiornamenti normativi per adeguarsi.
+
+REQUISITI CHIAVE DELLA CSRD:
+1. Applicazione degli ESRS (European Sustainability Reporting Standards)
+2. Analisi di doppia materialità
+3. Assurance (verifica esterna limitata, poi ragionevole)
+4. Pubblicazione nel formato elettronico XHTML (ESEF tagging)
+5. Integrazione nella Relazione sulla Gestione
+
+=======================================================================
+3. ESRS - EUROPEAN SUSTAINABILITY REPORTING STANDARDS
+=======================================================================
+
+RIFERIMENTO: Regolamento Delegato (UE) 2023/2772.
+
+Gli ESRS sono i 12 standard tecnici che definiscono cosa e come rendicontare
+nell'ambito della CSRD. Sono stati sviluppati dall'EFRAG (European Financial
+Reporting Advisory Group).
+
+STRUTTURA DEGLI ESRS:
+
+STANDARD TRASVERSALI (obbligatori):
+- ESRS 1: Requisiti generali (principi, struttura, linee guida)
+- ESRS 2: Informazioni generali (governance, strategia, materialità, metriche)
+
+STANDARD AMBIENTALI (soggetti a materialità):
+- ESRS E1: Cambiamento climatico (emissioni GHG, transizione energetica, scenari climatici)
+- ESRS E2: Inquinamento (aria, acqua, suolo, sostanze di preoccupazione)
+- ESRS E3: Acqua e risorse marine (consumo idrico, ecosistemi acquatici)
+- ESRS E4: Biodiversità ed ecosistemi (impatto su habitat, specie, suolo)
+- ESRS E5: Utilizzo delle risorse ed economia circolare (rifiuti, riciclo, design circolare)
+
+STANDARD SOCIALI (soggetti a materialità):
+- ESRS S1: Forza lavoro propria (condizioni di lavoro, diversità, salute e sicurezza)
+- ESRS S2: Lavoratori nella catena del valore (fornitori, subfornitori)
+- ESRS S3: Comunità interessate (impatti locali, popolazioni indigene)
+- ESRS S4: Consumatori e utilizzatori finali (sicurezza dei prodotti, privacy, marketing)
+
+STANDARD DI GOVERNANCE (soggetti a materialità):
+- ESRS G1: Condotta delle imprese (anticorruzione, lobbying, pagamenti, fisco responsabile)
+
+PRINCIPIO DI DOPPIA MATERIALITÀ:
+Le imprese devono condurre un'analisi per determinare quali ESRS tematici
+sono materiali (rilevanti) per la loro attività specifica.
+Solo i temi materiali richiedono disclosure completa.
+ESRS 1 ed ESRS 2 sono sempre obbligatori.
+
+=======================================================================
+4. D.LGS. 254/2016 - NORMATIVA ITALIANA (NFRD)
+=======================================================================
+
+AMBITO DI APPLICAZIONE (attuale, pre-CSRD pieno regime):
+- Enti di interesse pubblico con più di 500 dipendenti
+- Società quotate in borsa
+- Banche e assicurazioni di grandi dimensioni
+
+CONTENUTO MINIMO DELLA DICHIARAZIONE NON FINANZIARIA (DNF):
+1. Modello aziendale di gestione e organizzazione
+2. Politiche praticate (incluse due diligence)
+3. Risultati conseguiti
+4. Rischi principali connessi alle attività aziendali
+5. Indicatori fondamentali di prestazione non finanziaria
+
+TEMI MINIMI DA COPRIRE:
+- Ambiente (emissioni, energia, acqua, rifiuti)
+- Sociale e personale (occupazione, diritti, formazione)
+- Rispetto dei diritti umani
+- Lotta alla corruzione attiva e passiva
+- Diversità (composizione degli organi di governo)
+
+=======================================================================
+5. SFDR - SUSTAINABLE FINANCE DISCLOSURE REGULATION
+=======================================================================
+
+RIFERIMENTO: Regolamento (UE) 2019/2088, applicabile dal 10 marzo 2021.
+
+DESTINATARI: Partecipanti ai mercati finanziari e consulenti finanziari.
+Quindi: SGR, SICAV, banche, assicuratori, gestori di fondi pensione, consulenti finanziari.
+
+CLASSIFICAZIONE DEI PRODOTTI FINANZIARI:
+- ARTICOLO 6: prodotti senza caratteristiche ESG (ma con disclosure sui rischi di sostenibilità)
+- ARTICOLO 8 ("light green"): prodotti che promuovono caratteristiche ambientali o sociali
+- ARTICOLO 9 ("dark green"): prodotti con obiettivi di investimento sostenibile
+
+PRINCIPALI INDICATORI PAI (Principal Adverse Impact):
+Obbligatori per partecipanti con >500 dipendenti o che scelgono di pubblicarli.
+Includono: emissioni GHG, intensità carbonica, esposizione a combustibili fossili,
+gap retributivo di genere, esposizione a paesi con violazioni dei diritti umani.
+
+=======================================================================
+6. TASSONOMIA EUROPEA - DISCLOSURE OBBLIGATORIA
+=======================================================================
+
+RIFERIMENTO: Regolamento (UE) 2020/852.
+
+AZIENDE SOGGETTE ALLA DISCLOSURE TASSONOMIA:
+Le stesse soggette alla NFRD/CSRD.
+
+KPI OBBLIGATORI DA COMUNICARE:
+1. Quota di FATTURATO derivante da attività allineate alla Tassonomia
+2. Quota di SPESE IN CONTO CAPITALE (CapEx) allineate alla Tassonomia
+3. Quota di SPESE OPERATIVE (OpEx) allineate alla Tassonomia
+
+ATTIVITÀ COPERTE DALLA TASSONOMIA (aggiornamento 2024):
+- Energia (rinnovabili, trasmissione, storage)
+- Trasporti (mobilità elettrica, ferroviaria, navale sostenibile)
+- Costruzioni (edifici efficienti, ristrutturazioni energetiche)
+- Manifattura (produzione low-carbon, economia circolare)
+- Acqua e acque reflue
+- Foreste e gestione del territorio
+- Tecnologie ICT per la sostenibilità
+
+=======================================================================
+7. CSDDD - CORPORATE SUSTAINABILITY DUE DILIGENCE DIRECTIVE
+=======================================================================
+
+RIFERIMENTO: Direttiva (UE) 2024/1760, approvata nel maggio 2024.
+
+SCOPO: Imporre alle grandi imprese UE la dovuta diligenza su diritti umani e ambiente
+nell'intera catena del valore (supply chain).
+
+AMBITO:
+- Fase 1 (2027): grandi imprese >5.000 dipendenti e >1,5 miliardi € fatturato
+- Fase 2 (2028): imprese >3.000 dipendenti e >900 milioni € fatturato
+- Fase 3 (2029): imprese >1.000 dipendenti e >450 milioni € fatturato
+
+OBBLIGHI PRINCIPALI:
+1. Identificare e valutare i rischi di impatto negativo su diritti umani e ambiente
+2. Adottare misure preventive e correttive
+3. Implementare un meccanismo di reclamo
+4. Monitorare l'efficacia delle misure adottate
+5. Comunicare pubblicamente sulla due diligence (integrato con CSRD)
+
+SANZIONI: Fino al 5% del fatturato netto mondiale + responsabilità civile per danni.
+
+=======================================================================
+8. REGOLAMENTI SETTORIALI SPECIFICI
+=======================================================================
+
+SETTORE BANCARIO E FINANZIARIO:
+- EBA (European Banking Authority): linee guida sui rischi ESG per le banche
+- Pillar 3 ESG disclosure per le banche significative (da 2023)
+- ECB Guide on climate-related and environmental risks
+
+SETTORE ASSICURATIVO:
+- EIOPA: linee guida su integrazione dei rischi ESG nella Solvency II
+- Disclosure SFDR per prodotti assicurativi vita con componente investimento
+
+SETTORE ENERGETICO:
+- EU ETS (Emissions Trading Scheme): obblighi per impianti industriali ad alta intensità
+- RED III (Renewable Energy Directive): target rinnovabili 2030
+- EED (Energy Efficiency Directive): obblighi di audit energetico
+
+SETTORE AGRI-FOOD:
+- Farm to Fork Strategy: obiettivi di riduzione pesticidi e fertilizzanti
+- Deforestation Regulation (UE 2023/1115): divieto di importazione di materie prime
+  associate alla deforestazione (cacao, caffè, soia, olio di palma, carne, legno)
+
+=======================================================================
+9. SANZIONI E ENFORCEMENT
+=======================================================================
+
+CSRD - SANZIONI PER NON CONFORMITÀ:
+- Gli Stati Membri devono prevedere sanzioni effettive, proporzionate e dissuasive
+- In Italia (D.Lgs. 254/2016): sanzione fino a 100.000€ per DNF mancante o incompleta
+- La CSRD aumenterà le sanzioni: possibili fino a €10M o 5% del fatturato
+
+RESPONSABILITÀ DEGLI AMMINISTRATORI:
+- Obbligo di approvazione della relazione di sostenibilità da parte del CdA
+- Responsabilità personale degli amministratori per informazioni false o fuorvianti
+
+TASSONOMIA - ENFORCEMENT:
+- Autorità di vigilanza (CONSOB in Italia) verificano la conformità delle disclosure
+- Sanzioni per greenwashing nelle comunicazioni ESG
+
+=======================================================================
+10. STANDARD VOLONTARI E CERTIFICAZIONI
+=======================================================================
+
+ISO 14001 - GESTIONE AMBIENTALE:
+→ Sistema di gestione ambientale certificato da enti accreditati
+→ Riconosciuto globalmente, miglioramento continuo delle performance ambientali
+→ Adatto a: tutte le imprese, prerequisito per molti appalti
+
+ISO 26000 - RESPONSABILITÀ SOCIALE:
+→ Linea guida (non certificabile) sulla responsabilità sociale
+→ Copre: governance, diritti umani, lavoro, ambiente, pratiche leali, consumatori, comunità
+
+ISO 50001 - GESTIONE DELL'ENERGIA:
+→ Certificazione per i sistemi di gestione dell'energia
+→ Supporta l'audit energetico e gli obiettivi di riduzione consumi
+
+SA8000 - RESPONSABILITÀ SOCIALE:
+→ Standard per le condizioni di lavoro etiche nella supply chain
+→ Obbligatorio per molti fornitori di grandi brand internazionali
+
+B CORP CERTIFICATION:
+→ Certificazione per imprese ad alto impatto sociale e ambientale positivo
+→ Valutazione completa di governance, lavoratori, comunità, ambiente, clienti
+→ Trend crescente in Italia (+150 B Corp certificate nel 2023)
+
+ECOVADIS RATING:
+→ Piattaforma di valutazione ESG per le supply chain
+→ Richiesta da molti grandi acquirenti (Airbus, L'Oréal, Nestlé, Stellantis)
+→ Punteggio da 0 a 100 con medaglie Bronze, Silver, Gold, Platinum
+
+=======================================================================
+11. COME SCEGLIERE L'APPROCCIO GIUSTO IN BASE ALLA DIMENSIONE AZIENDALE
+=======================================================================
+
+MICRO-IMPRESA (<10 dipendenti, <2M€):
+→ Nessun obbligo normativo diretto
+→ Azioni consigliate: baseline emissioni, politica ambientale informale,
+  autovalutazione EcoVadis, comunicazione sostenibilità su sito web
+→ Benefici: posizionamento B2B, accesso a bandi green
+
+PICCOLA IMPRESA (10-49 dipendenti, 2-10M€):
+→ Nessun obbligo diretto (ma attenzione alla supply chain dei clienti soggetti a CSRD)
+→ Azioni consigliate: VSME Standard (ESRS PMI volontario), certificazione ISO 14001,
+  misurazione Carbon Footprint, EcoVadis rating
+→ Benefici: mantenimento contratti con grandi clienti, accesso a fondi europei
+
+MEDIA IMPRESA (50-249 dipendenti, 10-40M€):
+→ Probabilmente non direttamente soggetta alla CSRD (salvo quotata)
+→ Impatto indiretto tramite supply chain reporting dei clienti grandi
+→ Azioni consigliate: GRI Standards Core, VSME, obiettivi SBTi, EcoVadis
+→ Benefici: anticipazione dei futuri obblighi, vantaggio competitivo
+
+GRANDE IMPRESA (>250 dipendenti O >40M€ fatturato O >20M€ attivo, almeno 2 criteri):
+→ CSRD/ESRS OBBLIGATORIA (dal 2025 per anno 2025, dal 2026 per anno 2026)
+→ Tassonomia EU obbligatoria
+→ Doppia materialità obbligatoria
+→ Assurance esterna obbligatoria
+→ Azioni: avvio immediato del progetto CSRD, gap analysis, nomina ESG Manager
+
+SOCIETÀ QUOTATA (qualsiasi dimensione su mercato regolamentato UE):
+→ CSRD applicabile con standard LSME (dal 2026 per anno 2026)
+→ Attenzione a SFDR se gestisce prodotti finanziari
+→ Pillar 3 ESG se banca

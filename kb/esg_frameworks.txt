@@ -1,0 +1,323 @@
+ESG ADVISOR ITALIA - Knowledge Base: Framework e Standard di Rendicontazione ESG
+
+=======================================================================
+1. COSA SONO I REPORT ESG E PERCHÉ SONO IMPORTANTI
+=======================================================================
+
+Un report ESG (Environmental, Social, Governance) è un documento attraverso cui un'azienda
+comunica in modo trasparente le proprie performance, rischi e opportunità nelle tre dimensioni
+della sostenibilità:
+
+- ENVIRONMENTAL (Ambientale): emissioni di CO2, consumi energetici, gestione dell'acqua,
+  biodiversità, economia circolare, rifiuti.
+- SOCIAL (Sociale): condizioni di lavoro, diversità e inclusione, sicurezza, relazioni con
+  le comunità locali, catena di fornitura responsabile, diritti umani.
+- GOVERNANCE: struttura del consiglio di amministrazione, anticorruzione, trasparenza fiscale,
+  etica aziendale, gestione dei rischi, remunerazione degli executive.
+
+PERCHÉ FARE UN REPORT ESG:
+- Rispetto degli obblighi normativi (CSRD, NFRD, D.Lgs. 254/2016)
+- Accesso a finanziamenti ESG e green bond a condizioni favorevoli
+- Migliore reputazione e fiducia di clienti, fornitori, dipendenti
+- Attrazione di investitori istituzionali e fondi ESG
+- Riduzione dei rischi operativi e reputazionali
+- Vantaggio competitivo nelle gare d'appalto pubbliche
+- Miglioramento dell'efficienza operativa e riduzione dei costi
+
+=======================================================================
+2. PRINCIPALI FRAMEWORK DI RENDICONTAZIONE ESG
+=======================================================================
+
+----------------------------------------------------------------------
+2.1 GRI STANDARDS (Global Reporting Initiative)
+----------------------------------------------------------------------
+DESCRIZIONE: Il framework più diffuso al mondo per il reporting di sostenibilità.
+Fornisce standard universali e tematici applicabili a qualsiasi settore e dimensione aziendale.
+
+STRUTTURA:
+- GRI 1 (Foundation): principi fondamentali
+- GRI 2 (General Disclosures): informazioni sull'organizzazione
+- GRI 3 (Material Topics): processo di materialità
+- Standard tematici (GRI 200-400): economici, ambientali, sociali
+
+ADATTO A:
+- Aziende di tutte le dimensioni
+- Tutti i settori industriali
+- Prima rendicontazione ESG (profilo base)
+- Aziende che vogliono uno standard riconosciuto globalmente
+
+LIVELLI DI APPLICAZIONE:
+- "In accordance with GRI Standards - Core": requisiti minimi
+- "In accordance with GRI Standards - Comprehensive": copertura completa
+
+PUNTI DI FORZA: flessibilità, riconoscimento globale, ampia comunità di supporto.
+
+----------------------------------------------------------------------
+2.2 ESRS / CSRD (European Sustainability Reporting Standards)
+----------------------------------------------------------------------
+DESCRIZIONE: Standard europei obbligatori introdotti dalla CSRD (Corporate Sustainability
+Reporting Directive). Dal 2024-2026 sostituiranno progressivamente le dichiarazioni non
+finanziarie per le grandi imprese e le PMI quotate.
+
+STRUTTURA (12 standard tematici + 2 trasversali):
+- ESRS 1: Requisiti generali
+- ESRS 2: Informazioni generali
+- ESRS E1: Cambiamento climatico
+- ESRS E2: Inquinamento
+- ESRS E3: Acqua e risorse marine
+- ESRS E4: Biodiversità ed ecosistemi
+- ESRS E5: Utilizzo delle risorse ed economia circolare
+- ESRS S1: Forza lavoro propria
+- ESRS S2: Lavoratori nella catena del valore
+- ESRS S3: Comunità interessate
+- ESRS S4: Consumatori e utilizzatori finali
+- ESRS G1: Condotta delle imprese
+
+PRINCIPIO CHIAVE - DOPPIA MATERIALITÀ:
+Le aziende devono analizzare sia:
+a) L'impatto finanziario della sostenibilità sull'azienda (outside-in)
+b) L'impatto dell'azienda sull'ambiente e la società (inside-out)
+
+ADATTO A:
+- Grandi imprese (>250 dipendenti O >40M€ fatturato O >20M€ attivo)
+- PMI quotate su mercati regolamentati UE
+- Imprese con controllanti soggette a CSRD
+
+----------------------------------------------------------------------
+2.3 SASB (Sustainability Accounting Standards Board)
+----------------------------------------------------------------------
+DESCRIZIONE: Framework orientato agli investitori, specifico per settore industriale.
+Fornisce standard di materialità per 77 settori distinti.
+
+SETTORI COPERTI: tecnologia, energia, trasporti, cibo e bevande, salute, finanza, ecc.
+
+ADATTO A:
+- Aziende quotate in borsa
+- Aziende che comunicano con investitori istituzionali
+- Settori specifici con metriche standardizzate
+- Complementare al GRI e agli ESRS
+
+PUNTI DI FORZA: comparabilità con competitors del settore, focus su informazioni materiali
+per gli investitori.
+
+----------------------------------------------------------------------
+2.4 TCFD (Task Force on Climate-related Financial Disclosures)
+----------------------------------------------------------------------
+DESCRIZIONE: Framework specifico per la disclosure dei rischi e delle opportunità
+legate al cambiamento climatico. Ora parzialmente integrato negli ESRS E1.
+
+QUATTRO PILASTRI:
+1. Governance: come il CdA supervisiona i rischi climatici
+2. Strategy: impatti della transizione e fisica sui business model
+3. Risk Management: processi di identificazione e gestione dei rischi climatici
+4. Metrics & Targets: metriche e obiettivi di riduzione delle emissioni
+
+ADATTO A:
+- Aziende con forte esposizione ai rischi climatici (energia, manifattura, agri-food)
+- Aziende che richiedono finanziamenti da investitori climate-conscious
+- Aziende che vogliono implementare scenari climatici (1.5°C, 2°C, 4°C)
+- Complementare a CSRD/ESRS E1
+
+----------------------------------------------------------------------
+2.5 CDP (Carbon Disclosure Project)
+----------------------------------------------------------------------
+DESCRIZIONE: Piattaforma globale di disclosure su clima, acqua e foreste.
+Le aziende rispondono a questionari standardizzati e ricevono un punteggio (A-D).
+
+MODULI DISPONIBILI:
+- Climate Change: emissioni Scope 1, 2, 3, target SBTi
+- Water Security: consumi idrici, rischi di scarsità
+- Forests: deforestazione nella supply chain
+
+ADATTO A:
+- Aziende con clienti o investitori che richiedono CDP
+- Grandi imprese con impatto ambientale significativo
+- Settori: energia, agricoltura, produzione industriale, retail
+- Aziende che partecipano a gare con grandi corporate
+
+----------------------------------------------------------------------
+2.6 TASSONOMIA EUROPEA (EU Taxonomy Regulation)
+----------------------------------------------------------------------
+DESCRIZIONE: Sistema di classificazione europeo che definisce quali attività economiche
+possono essere considerate "sostenibili" (green). Obbligatoria per le imprese soggette a CSRD.
+
+SEI OBIETTIVI AMBIENTALI:
+1. Mitigazione del cambiamento climatico
+2. Adattamento al cambiamento climatico
+3. Uso sostenibile dell'acqua
+4. Transizione verso l'economia circolare
+5. Prevenzione dell'inquinamento
+6. Protezione della biodiversità
+
+CRITERI DI CONFORMITÀ:
+- Contributo sostanziale ad almeno uno dei 6 obiettivi
+- DNSH (Do No Significant Harm): non causare danni agli altri 5 obiettivi
+- Rispetto delle garanzie sociali minime (OCSE, ILO)
+
+KPI DA RIPORTARE:
+- % del fatturato tassonomia-allineato
+- % delle spese in conto capitale (CapEx) tassonomia-allineate
+- % delle spese operative (OpEx) tassonomia-allineate
+
+----------------------------------------------------------------------
+2.7 STANDARD IIRC / INTEGRATED REPORTING (<IR>)
+----------------------------------------------------------------------
+DESCRIZIONE: Framework per il Bilancio Integrato che combina informazioni finanziarie
+e non finanziarie in un unico documento strategico.
+
+SEI CAPITALI:
+1. Finanziario
+2. Produttivo
+3. Intellettuale
+4. Umano
+5. Sociale e relazionale
+6. Naturale
+
+ADATTO A:
+- Aziende mature nella gestione ESG
+- Società quotate che vogliono una comunicazione integrata
+- Grandi gruppi multinazionali
+
+----------------------------------------------------------------------
+2.8 UN SDGS (Obiettivi di Sviluppo Sostenibile delle Nazioni Unite)
+----------------------------------------------------------------------
+DESCRIZIONE: 17 Obiettivi di Sviluppo Sostenibile dell'Agenda 2030 ONU.
+Non è un framework di reporting in sé, ma un riferimento strategico
+che molte aziende usano per allineare le proprie strategie ESG.
+
+17 GOALS:
+1. No poverty | 2. Zero hunger | 3. Good health | 4. Quality education |
+5. Gender equality | 6. Clean water | 7. Affordable energy | 8. Decent work |
+9. Industry & innovation | 10. Reduced inequalities | 11. Sustainable cities |
+12. Responsible consumption | 13. Climate action | 14. Life below water |
+15. Life on land | 16. Peace & justice | 17. Partnerships
+
+ADATTO A: tutte le aziende, come quadro di riferimento strategico complementare.
+
+=======================================================================
+3. QUALE FRAMEWORK SCEGLIERE IN BASE ALLE CARATTERISTICHE AZIENDALI
+=======================================================================
+
+PRIMA RENDICONTAZIONE / PMI NON QUOTATA:
+→ Inizia con GRI Standards (Core) + allineamento agli UN SDGs
+→ Considera il VSME Standard (ESRS semplificato per le PMI)
+
+GRANDE IMPRESA (>250 dipendenti o soglie CSRD):
+→ CSRD/ESRS obbligatoria dal 2025 (anno di riferimento 2024)
+→ Integra con GRI (per comparabilità internazionale)
+→ Tassonomia EU per la disclosure finanziaria sostenibile
+
+PMI QUOTATA SU MERCATI UE:
+→ CSRD/ESRS obbligatoria (standard semplificati LSME)
+→ CDP se presente nella supply chain di grandi corporate
+
+SETTORE FINANZIARIO / ASSET MANAGEMENT:
+→ SFDR per i prodotti finanziari
+→ CSRD/ESRS per la disclosure aziendale
+→ TCFD per i rischi climatici del portafoglio
+
+SETTORE ENERGIA / INDUSTRIA AD ALTA INTENSITÀ CARBONICA:
+→ CSRD/ESRS E1 (clima) obbligatoria e prioritaria
+→ TCFD per scenario analysis
+→ CDP Climate Change
+→ SBTi (Science Based Targets) per gli obiettivi di riduzione emissioni
+
+SETTORE AGRI-FOOD / RETAIL:
+→ GRI + CDP Forests/Water
+→ CSRD/ESRS con focus su S2 (supply chain) e E4 (biodiversità)
+
+AZIENDA CON FORTE COMPONENTE FINANZIARIA (ACCESSO A CREDITO):
+→ Tassonomia EU (per green bond/loan)
+→ SFDR se gestisce prodotti finanziari
+→ CSRD/ESRS
+
+=======================================================================
+4. IMPATTI POSITIVI DELLA COMPLIANCE ESG (TRIPLE BOTTOM LINE)
+=======================================================================
+
+----------------------------------------------------------------------
+4.1 IMPATTI ECONOMICI E FINANZIARI
+----------------------------------------------------------------------
+- Accesso preferenziale a finanziamenti sostenibili (green bond, sustainability-linked loan)
+  con spread ridotti (tipicamente 0,05-0,25% in meno)
+- Rating ESG elevato = minor costo del capitale e del debito
+- Attrazione di investitori ESG (i fondi sostenibili gestiscono oltre 35 trilioni $ globalmente)
+- Riduzione dei costi operativi tramite efficienza energetica (risparmio medio 20-30%)
+- Riduzione dei costi assicurativi grazie alla gestione proattiva dei rischi
+- Vantaggio nelle gare d'appalto (PA e grandi corporate richiedono rating ESG)
+- Prevenzione di sanzioni normative (CSRD: fino a €10M o 5% del fatturato per non conformità)
+- Aumento del valore aziendale (EBITDA premium del 10-20% per aziende ad alto rating ESG)
+- Migliore accesso a mercati internazionali con requisiti di sostenibilità
+
+----------------------------------------------------------------------
+4.2 IMPATTI SOCIALI
+----------------------------------------------------------------------
+- Miglioramento della soddisfazione e fidelizzazione dei dipendenti (riduzione turnover)
+- Attrazione dei talenti: il 64% dei Millennials/Gen Z preferisce datori ESG-oriented
+- Riduzione degli infortuni sul lavoro e dei costi correlati
+- Rafforzamento delle relazioni con le comunità locali
+- Miglioramento della reputazione del brand (ESG reputation premium)
+- Contributo agli obiettivi ONU SDGs (rendiconto di impatto positivo sulla società)
+- Certificazioni etiche (SA8000, Fair Trade) = apertura a nuovi mercati e clienti
+- Riduzione dei rischi legali e reputazionali nella supply chain
+
+----------------------------------------------------------------------
+4.3 IMPATTI AMBIENTALI
+----------------------------------------------------------------------
+- Riduzione delle emissioni di CO2 e contributo agli obiettivi Paris Agreement (1.5°C)
+- Risparmio di energia e risorse naturali (economia circolare)
+- Riduzione dei rifiuti e aumento del tasso di riciclo
+- Protezione della biodiversità e degli ecosistemi
+- Riduzione della dipendenza da combustibili fossili (resilienza ai prezzi energetici)
+- Conformità alle normative ambientali europee e nazionali
+- Mitigazione dei rischi fisici del cambiamento climatico (alluvioni, siccità, eventi estremi)
+- Contributo alla transizione verde dell'economia italiana ed europea
+
+=======================================================================
+5. PROCESSO DI IMPLEMENTAZIONE ESG - ROADMAP TIPICA
+=======================================================================
+
+FASE 1 - ANALISI DI MATERIALITÀ (1-3 mesi):
+→ Identificazione degli stakeholder chiave
+→ Survey interna ed esterna
+→ Mappatura dei temi materiali ESG rilevanti per il settore
+→ Definizione della matrice di materialità (doppia per CSRD)
+
+FASE 2 - RACCOLTA DATI E BASELINE (2-4 mesi):
+→ Inventario delle emissioni GHG (Scope 1, 2, 3)
+→ Raccolta KPI sociali e di governance
+→ Gap analysis rispetto al framework scelto
+→ Definizione obiettivi SMART e KPI di monitoraggio
+
+FASE 3 - REDAZIONE DEL REPORT (1-3 mesi):
+→ Strutturazione del documento secondo il framework
+→ Revisione interna da parte del management
+→ Verifica esterna (assurance) da parte di revisori certificati
+→ Approvazione del CdA e pubblicazione
+
+FASE 4 - COMUNICAZIONE E MIGLIORAMENTO CONTINUO:
+→ Pubblicazione sul sito web aziendale
+→ Presentazione agli stakeholder
+→ Integrazione nel sistema di gestione aziendale
+→ Monitoraggio trimestrale dei KPI
+→ Aggiornamento annuale del report
+
+=======================================================================
+6. GLOSSARIO ESG ESSENZIALE
+=======================================================================
+
+ASSURANCE: Verifica indipendente dei dati ESG da parte di revisori terzi (limited o reasonable).
+CSRD: Corporate Sustainability Reporting Directive (UE 2022/2464).
+DOPPIA MATERIALITÀ: Analisi degli impatti dell'azienda sulla sostenibilità E degli impatti della sostenibilità sull'azienda.
+DNSH: Do No Significant Harm - principio della Tassonomia EU.
+ESRS: European Sustainability Reporting Standards - gli standard tecnici della CSRD.
+GHG: Gas a Effetto Serra (CO2, CH4, N2O, ecc.).
+KPI: Key Performance Indicator - indicatori chiave di performance.
+MATERIALITÀ: Processo per identificare i temi ESG più rilevanti per l'azienda e i suoi stakeholder.
+NFRD: Non-Financial Reporting Directive (precedente alla CSRD).
+SBTI: Science Based Targets initiative - framework per obiettivi di riduzione emissioni allineati alla scienza.
+SCOPE 1: Emissioni dirette dell'azienda (combustione in sede, flotta propria).
+SCOPE 2: Emissioni indirette da energia acquistata (elettricità, calore, vapore).
+SCOPE 3: Tutte le altre emissioni indirette (catena di fornitura, uso del prodotto, fine vita).
+SFDR: Sustainable Finance Disclosure Regulation (per i prodotti finanziari).
+VSME: Voluntary Standard for Small and Medium Enterprises (ESRS semplificato per PMI).

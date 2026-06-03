@@ -1,0 +1,19 @@
+[project]
+name = "esg-advisor-italia"
+version = "0.1.0"
+description = "Assistente virtuale ESG per orientarsi nel reporting e nella compliance ESG"
+authors = [
+    {name = "Studente", email = "studente@example.com"}
+]
+readme = "README.md"
+requires-python = "<4.0.0,>=3.9"
+dependencies = [
+    "chainlit (>=2.0.603,<3.0.0)",
+    "openai (>=1.60.2,<2.0.0)",
+    "resend (>=2.6.0,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
